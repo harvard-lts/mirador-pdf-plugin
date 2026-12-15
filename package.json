@@ -1,6 +1,6 @@
 {
   "name": "@harvard-lts/mirador-pdf-plugin",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "A Mirador 4 plugin that interacts with MPS PDF Download Service ",
   "module": "dist/es/index.js",
   "files": [
@@ -29,9 +29,9 @@
   "dependencies": {
     "@emotion/react": "^11.11.0",
     "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^7.0.0",
     "@mui/material": "^7.0.0",
     "@mui/system": "^7.0.0",
-    "@mui/icons-material": "^7.0.0",
     "jquery": "^3.7.0",
     "prop-types": "^15.8.1",
     "react": "^19.0.0",
@@ -41,7 +41,6 @@
     "redux-saga": "^1.2.3"
   },
   "devDependencies": {
-    "@babel/cli": "^7.26.4",
     "@babel/core": "^7.26.0",
     "@babel/preset-env": "^7.21.4",
     "@babel/preset-react": "^7.18.6",
